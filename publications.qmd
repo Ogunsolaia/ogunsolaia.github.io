@@ -35,7 +35,7 @@ For an updated publication and citation record, visit my [Google Scholar](https:
 ### 2023
 
 6. **Ogunsola, I. A.**, Dawodu, G. A., Soyinka, A. T., Osinuga, I. A., and Adetona, B. O. (2023). Transmuted logistic-exponential distribution for modelling lifetime data. *Thailand Statistician*, **21**(4), 943–960.  
-   **Article:** [Journal publication](https://ph02.tci-thaijo.org/index.php/thaistat/article/view/251070)
+   **Article:** [Journal link](https://ph02.tci-thaijo.org/index.php/thaistat/article/view/251070)
 
 ### 2021
 
@@ -43,22 +43,22 @@ For an updated publication and citation record, visit my [Google Scholar](https:
    **DOI:** [10.33003/fjs-2021-0501-539](https://doi.org/10.33003/fjs-2021-0501-539)
 
 8. Olayiwola, O. M., Apantaku, F. S., Imarhia, F. O., Yusuff, K. M., **Ogunsola, I. A.**, and Olawoore, S. A. (2021). A modified estimator for population parameters in the presence of outliers. *UNIPORT Journal of Engineering and Scientific Research*, **6**(1), 85–89.  
-   **Article:** [Journal PDF](https://www.ujesr.org/images/vol6/Article-11.pdf)
+   **Article:** [Journal link](https://www.ujesr.org/images/vol6/Article-11.pdf)
 
 ### 2020
 
 9. **Ogunsola, I. A.**, Akinpeloye, J. O., and Dada, L. A. (2020). Probability distribution fitting to maternal mortality in Nigeria. *International Journal of Mathematical Modelling & Computations*, **10**(2), 125–132.  
-   **Article:** [Journal publication](https://oiccpress.com/ijm2c/article/view/11064)
+   **Article:** [Journal link](https://oiccpress.com/ijm2c/article/view/11064)
 
 10. Ajadi, N., **Ogunsola, I.**, and Damisa, S. (2020). Modelling the occurrence of the novel pandemic COVID-19 outbreak in Nigeria: A Box and Jenkins approach. *International Journal of Mathematical Modelling & Computations*, **10**(3), 239–248.  
     **Article:** [Journal publication](https://oiccpress.com/ijm2c/article/view/11071)  
     **Preprint DOI:** [10.1101/2020.06.15.20131136](https://doi.org/10.1101/2020.06.15.20131136)
 
 11. **Ogunsola, I. A.**, Olayiwola, O. M., and Sowola, B. O. (2020). Modeling unemployment rates in Nigeria using time series approach. *Asian Journal of Mathematical Sciences*, **10**(2).  
-    **Article:** [SSRN record](https://ssrn.com/abstract=3813692)
+    **Article:** [Journal link here](https://ssrn.com/abstract=3813692)
 
 12. Dawodu, G. A., **Ogunsola, I. A.**, and Asiribo, O. E. (2020). Hierarchical clustering and the determination of maturity in trees. *Pacific Journal of Science and Technology*, **21**(1), 121–127.  
-    **Article:** [Full text](http://www.akamaiuniversity.us/PJST21_1_121.pdf)
+    **Article:** [Journal link here](http://www.akamaiuniversity.us/PJST21_1_121.pdf)
 
 ## Preprints and Working Papers
 
@@ -74,7 +74,7 @@ For an updated publication and citation record, visit my [Google Scholar](https:
 ## Conference Proceedings
 
 1. Abibu, W. A., Sakariyau, A. O., Bamigbade, G. B., Oyebisi, A. K., and **Ogunsola, I.** (2021). Consumer perception of ready-to-eat fruits sold in Ogun and Lagos, Nigeria during the COVID-19 pandemic. *Proceedings of the 5th International Student Science Congress*, Izmir Katip Celebi University, Turkey, pp. 1–9.  
-   **Proceedings:** [Conference publication](https://sciencecon.org/consumer-perception-of-ready-to-eat-fruits-sold-in-ogun-and-lagos-nigeria-during-the-covid-19-pandemic-abibu-bamigbade-oyebisi-ogunsola-sakariyau/)
+   **Proceedings:** [Link here](https://sciencecon.org/consumer-perception-of-ready-to-eat-fruits-sold-in-ogun-and-lagos-nigeria-during-the-covid-19-pandemic-abibu-bamigbade-oyebisi-ogunsola-sakariyau/)
 
 ## Research Profiles
 
@@ -82,3 +82,4 @@ For an updated publication and citation record, visit my [Google Scholar](https:
 - [ORCID](https://orcid.org/0000-0003-2272-1530)
 - [University of Manchester Research Profile](https://research.manchester.ac.uk/en/persons/isqeel-ogunsola/)
 - [GitHub](https://github.com/Ogunsolaia)
+  

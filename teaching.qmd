@@ -73,7 +73,6 @@ I contributed to the delivery of theoretical and applied statistics courses, sup
 |:---|:---|
 | STS 104 | Introduction to Statistical Computing |
 | STS 181 | Probability 1 |
-| STS 181 | Probability 1 |
 | STS 213 | Distribution Theory I |
 | STS 201 | Statistics for Agric. & Biological Sciences |
 | STS 214 | Introduction to Socio-Economic Statistics |
@@ -109,8 +108,6 @@ My research experience in developing statistical methods and open-source softwar
 ::: {.feature-card}
 
 ### Associate Fellow of Advance HE (AFHEA)
-
-**Awarded: 10 November 2026**
 
 I am an Associate Fellow of Advance HE, awarded in recognition of my attainment against the Professional Standards Framework for teaching and supporting learning in higher education.
 
@@ -157,12 +154,10 @@ I am interested in teaching undergraduate and postgraduate courses in:
 - Statistical Computing with R.
 - Design and Analysis of Experiments.
 - Applied Statistics and Data Analysis.
-- Research Methods and Reproducible Research.
-
 
 
 ## Teaching Enquiries
 
-I an opened to teaching, research and postdoc opportunities.
+I an open to teaching, research and postdoc opportunities.
 
 For teaching-related enquiries, please contact me at [isqeel.ogunsola@manchester.ac.uk](mailto:isqeel.ogunsola@manchester.ac.uk).

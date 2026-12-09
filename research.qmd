@@ -131,7 +131,7 @@ My developing research interests include:
 - Causal identification and estimation under spatial confounding and interference.
 - Causal mediation analysis with spatially structured confounding and interference.
 - Spatiotemporal modelling of environmental and public health outcomes.
-- Reproducible statistical software and computational methodology.
+
 
 My longer-term objective is to develop statistically principled and computationally accessible methods for drawing reliable causal conclusions from complex observational data.
 
