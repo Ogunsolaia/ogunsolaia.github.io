@@ -68,13 +68,16 @@ For an updated publication and citation record, visit my [Google Scholar](https:
 2. **Ogunsola, I. A.**, and Johnson, O. (2026). Disentangling spatial interference and spatial confounding biases in causal inference. *arXiv preprint*, arXiv:2602.02777.  
    **DOI:** [10.48550/arXiv.2602.02777](https://doi.org/10.48550/arXiv.2602.02777)
 
-3. **Ogunsola, I. A.**, Ajadi, N. A., and Adepoju, G. D. (2026). A new SMP transformed standard Weibull distribution for health data modelling. *arXiv preprint*, arXiv:2602.14303.  
-   **DOI:** [10.48550/arXiv.2602.14303](https://doi.org/10.48550/arXiv.2602.14303)
+## Conference Proceedings/Book of Abstract
 
-## Conference Proceedings
+1. **Ogunsola, I. A.**, Thomas H., and Johnson, O. (2026). Disentangling Spatial Confounding and Interference in Causal Inference}.
+*Paper presented at the GeoMed Conference*, University of Navarra, Spain, 16--19 June 2026. 
+    **Book of Abstract:** [Link here](https://geomed-conference.com/wp-content/uploads/2026/06/BookAbstracts_GEOMED2026_20260609.pdf)
 
-1. Abibu, W. A., Sakariyau, A. O., Bamigbade, G. B., Oyebisi, A. K., and **Ogunsola, I.** (2021). Consumer perception of ready-to-eat fruits sold in Ogun and Lagos, Nigeria during the COVID-19 pandemic. *Proceedings of the 5th International Student Science Congress*, Izmir Katip Celebi University, Turkey, pp. 1–9.  
+2. Abibu, W. A., Sakariyau, A. O., Bamigbade, G. B., Oyebisi, A. K., and **Ogunsola, I.** (2021). Consumer perception of ready-to-eat fruits sold in Ogun and Lagos, Nigeria during the COVID-19 pandemic. *Proceedings of the 5th International Student Science Congress*, Izmir Katip Celebi University, Turkey, pp. 1–9.  
    **Proceedings:** [Link here](https://sciencecon.org/consumer-perception-of-ready-to-eat-fruits-sold-in-ogun-and-lagos-nigeria-during-the-covid-19-pandemic-abibu-bamigbade-oyebisi-ogunsola-sakariyau/)
+
+
 
 ## Research Profiles
 
